@@ -1,5 +1,3 @@
-<p align="center" dir="ltr"><a href="../../README.md">English</a> · <a href="../../docs/lang/zh-Hans.md">简体中文</a> · <a href="../../docs/lang/zh-Hant.md">繁體中文</a> · <a href="../../docs/lang/ja.md">日本語</a> · <a href="../../docs/lang/ko.md">한국어</a> · <a href="../../docs/lang/ru.md">Русский</a> · <a href="../../docs/lang/tr.md">Türkçe</a> · <a href="../../docs/lang/vi.md">Tiếng Việt</a> · <strong>العربية</strong> · <a href="../../docs/lang/fa.md">فارسی</a></p>
-
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="../../branding/xtrim-dark.png">
@@ -9,17 +7,15 @@
 
 <h1 align="center">Xtrim Pro</h1>
 
+<p align="center" dir="ltr"><a href="../../README.md">English</a> · <a href="../../docs/lang/zh-Hans.md">简体中文</a> · <a href="../../docs/lang/zh-Hant.md">繁體中文</a> · <a href="../../docs/lang/ja.md">日本語</a> · <a href="../../docs/lang/ko.md">한국어</a> · <a href="../../docs/lang/ru.md">Русский</a> · <a href="../../docs/lang/tr.md">Türkçe</a> · <a href="../../docs/lang/vi.md">Tiếng Việt</a> · <strong>العربية</strong> · <a href="../../docs/lang/fa.md">فارسی</a></p>
+
 <div dir="rtl">
 
-<p align="center">بدّل بين الوكيل وVPN على جهاز Mac، وراقب حركة البيانات لحظيًا وحدّد أسباب بطء الشبكة.</p>
+بدّل بين الوكيل وVPN على جهاز Mac، وراقب حركة البيانات لحظيًا وحدّد أسباب بطء الشبكة.
 
-<p align="center">
-  <a href="https://github.com/Zichao-xu/Xtrim-Pro/releases/latest/download/Xtrim-macOS.dmg"><strong>تنزيل نسخة Mac ‏(DMG)</strong></a> ·
-  <a href="https://github.com/Zichao-xu/Xtrim-Pro/releases/latest">ملاحظات الإصدار وقيم التحقق</a> ·
-  <a href="https://github.com/Zichao-xu/Xtrim-Pro/issues">الإبلاغ عن مشكلة</a>
-</p>
+جهاز Mac بشريحة Apple · ‏macOS 14 أو أحدث
 
-<p align="center">جهاز Mac بشريحة Apple · ‏macOS 14 أو أحدث</p>
+<a href="https://github.com/Zichao-xu/Xtrim-Pro/releases/latest/download/Xtrim-macOS.dmg"><strong>تنزيل نسخة Mac ‏(DMG)</strong></a> · <a href="https://github.com/Zichao-xu/Xtrim-Pro/releases/latest">ملاحظات الإصدار وقيم التحقق</a> · <a href="https://github.com/Zichao-xu/Xtrim-Pro/issues">الإبلاغ عن مشكلة</a>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="../../docs/images/hud-dark.png">

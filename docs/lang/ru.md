@@ -1,5 +1,3 @@
-<p align="center" dir="ltr"><a href="../../README.md">English</a> · <a href="../../docs/lang/zh-Hans.md">简体中文</a> · <a href="../../docs/lang/zh-Hant.md">繁體中文</a> · <a href="../../docs/lang/ja.md">日本語</a> · <a href="../../docs/lang/ko.md">한국어</a> · <strong>Русский</strong> · <a href="../../docs/lang/tr.md">Türkçe</a> · <a href="../../docs/lang/vi.md">Tiếng Việt</a> · <a href="../../docs/lang/ar.md">العربية</a> · <a href="../../docs/lang/fa.md">فارسی</a></p>
-
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="../../branding/xtrim-dark.png">
@@ -9,15 +7,13 @@
 
 <h1 align="center">Xtrim Pro</h1>
 
-<p align="center">Переключайтесь между прокси и VPN на Mac, следите за трафиком и находите причины замедления сети.</p>
+<p align="center" dir="ltr"><a href="../../README.md">English</a> · <a href="../../docs/lang/zh-Hans.md">简体中文</a> · <a href="../../docs/lang/zh-Hant.md">繁體中文</a> · <a href="../../docs/lang/ja.md">日本語</a> · <a href="../../docs/lang/ko.md">한국어</a> · <strong>Русский</strong> · <a href="../../docs/lang/tr.md">Türkçe</a> · <a href="../../docs/lang/vi.md">Tiếng Việt</a> · <a href="../../docs/lang/ar.md">العربية</a> · <a href="../../docs/lang/fa.md">فارسی</a></p>
 
-<p align="center">
-  <a href="https://github.com/Zichao-xu/Xtrim-Pro/releases/latest/download/Xtrim-macOS.dmg"><strong>Скачать для Mac (DMG)</strong></a> ·
-  <a href="https://github.com/Zichao-xu/Xtrim-Pro/releases/latest">Изменения и контрольные суммы</a> ·
-  <a href="https://github.com/Zichao-xu/Xtrim-Pro/issues">Сообщить о проблеме</a>
-</p>
+Переключайтесь между прокси и VPN на Mac, следите за трафиком и находите причины замедления сети.
 
-<p align="center">Mac с чипом Apple · macOS 14 или новее</p>
+Mac с чипом Apple · macOS 14 или новее
+
+<a href="https://github.com/Zichao-xu/Xtrim-Pro/releases/latest/download/Xtrim-macOS.dmg"><strong>Скачать для Mac (DMG)</strong></a> · <a href="https://github.com/Zichao-xu/Xtrim-Pro/releases/latest">Изменения и контрольные суммы</a> · <a href="https://github.com/Zichao-xu/Xtrim-Pro/issues">Сообщить о проблеме</a>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="../../docs/images/hud-dark.png">

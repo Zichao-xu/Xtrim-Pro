@@ -1,5 +1,3 @@
-<p align="center" dir="ltr"><a href="../../README.md">English</a> · <a href="../../docs/lang/zh-Hans.md">简体中文</a> · <a href="../../docs/lang/zh-Hant.md">繁體中文</a> · <strong>日本語</strong> · <a href="../../docs/lang/ko.md">한국어</a> · <a href="../../docs/lang/ru.md">Русский</a> · <a href="../../docs/lang/tr.md">Türkçe</a> · <a href="../../docs/lang/vi.md">Tiếng Việt</a> · <a href="../../docs/lang/ar.md">العربية</a> · <a href="../../docs/lang/fa.md">فارسی</a></p>
-
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="../../branding/xtrim-dark.png">
@@ -9,15 +7,13 @@
 
 <h1 align="center">Xtrim Pro</h1>
 
-<p align="center">Mac でプロキシと VPN を切り替え、通信量をリアルタイムで確認して、速度低下の原因を探れます。</p>
+<p align="center" dir="ltr"><a href="../../README.md">English</a> · <a href="../../docs/lang/zh-Hans.md">简体中文</a> · <a href="../../docs/lang/zh-Hant.md">繁體中文</a> · <strong>日本語</strong> · <a href="../../docs/lang/ko.md">한국어</a> · <a href="../../docs/lang/ru.md">Русский</a> · <a href="../../docs/lang/tr.md">Türkçe</a> · <a href="../../docs/lang/vi.md">Tiếng Việt</a> · <a href="../../docs/lang/ar.md">العربية</a> · <a href="../../docs/lang/fa.md">فارسی</a></p>
 
-<p align="center">
-  <a href="https://github.com/Zichao-xu/Xtrim-Pro/releases/latest/download/Xtrim-macOS.dmg"><strong>Mac 版をダウンロード（DMG）</strong></a> ·
-  <a href="https://github.com/Zichao-xu/Xtrim-Pro/releases/latest">リリースノートとチェックサム</a> ·
-  <a href="https://github.com/Zichao-xu/Xtrim-Pro/issues">問題を報告</a>
-</p>
+Mac でプロキシと VPN を切り替え、通信量をリアルタイムで確認して、速度低下の原因を探れます。
 
-<p align="center">Apple シリコン搭載 Mac · macOS 14 以降</p>
+Apple シリコン搭載 Mac · macOS 14 以降
+
+<a href="https://github.com/Zichao-xu/Xtrim-Pro/releases/latest/download/Xtrim-macOS.dmg"><strong>Mac 版をダウンロード（DMG）</strong></a> · <a href="https://github.com/Zichao-xu/Xtrim-Pro/releases/latest">リリースノートとチェックサム</a> · <a href="https://github.com/Zichao-xu/Xtrim-Pro/issues">問題を報告</a>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="../../docs/images/hud-dark.png">

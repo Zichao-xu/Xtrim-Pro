@@ -1,5 +1,3 @@
-<p align="center" dir="ltr"><a href="../../README.md">English</a> · <a href="../../docs/lang/zh-Hans.md">简体中文</a> · <a href="../../docs/lang/zh-Hant.md">繁體中文</a> · <a href="../../docs/lang/ja.md">日本語</a> · <strong>한국어</strong> · <a href="../../docs/lang/ru.md">Русский</a> · <a href="../../docs/lang/tr.md">Türkçe</a> · <a href="../../docs/lang/vi.md">Tiếng Việt</a> · <a href="../../docs/lang/ar.md">العربية</a> · <a href="../../docs/lang/fa.md">فارسی</a></p>
-
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="../../branding/xtrim-dark.png">
@@ -9,15 +7,13 @@
 
 <h1 align="center">Xtrim Pro</h1>
 
-<p align="center">Mac에서 프록시와 VPN을 전환하고 실시간 트래픽을 보면서 네트워크 병목을 찾으세요.</p>
+<p align="center" dir="ltr"><a href="../../README.md">English</a> · <a href="../../docs/lang/zh-Hans.md">简体中文</a> · <a href="../../docs/lang/zh-Hant.md">繁體中文</a> · <a href="../../docs/lang/ja.md">日本語</a> · <strong>한국어</strong> · <a href="../../docs/lang/ru.md">Русский</a> · <a href="../../docs/lang/tr.md">Türkçe</a> · <a href="../../docs/lang/vi.md">Tiếng Việt</a> · <a href="../../docs/lang/ar.md">العربية</a> · <a href="../../docs/lang/fa.md">فارسی</a></p>
 
-<p align="center">
-  <a href="https://github.com/Zichao-xu/Xtrim-Pro/releases/latest/download/Xtrim-macOS.dmg"><strong>Mac용 다운로드(DMG)</strong></a> ·
-  <a href="https://github.com/Zichao-xu/Xtrim-Pro/releases/latest">릴리스 노트 및 체크섬</a> ·
-  <a href="https://github.com/Zichao-xu/Xtrim-Pro/issues">문제 신고</a>
-</p>
+Mac에서 프록시와 VPN을 전환하고 실시간 트래픽을 보면서 네트워크 병목을 찾으세요.
 
-<p align="center">Apple Silicon · macOS 14 이상</p>
+Apple Silicon · macOS 14 이상
+
+<a href="https://github.com/Zichao-xu/Xtrim-Pro/releases/latest/download/Xtrim-macOS.dmg"><strong>Mac용 다운로드(DMG)</strong></a> · <a href="https://github.com/Zichao-xu/Xtrim-Pro/releases/latest">릴리스 노트 및 체크섬</a> · <a href="https://github.com/Zichao-xu/Xtrim-Pro/issues">문제 신고</a>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="../../docs/images/hud-dark.png">

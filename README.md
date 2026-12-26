@@ -1,5 +1,3 @@
-<p align="center" dir="ltr"><strong>English</strong> · <a href="docs/lang/zh-Hans.md">简体中文</a> · <a href="docs/lang/zh-Hant.md">繁體中文</a> · <a href="docs/lang/ja.md">日本語</a> · <a href="docs/lang/ko.md">한국어</a> · <a href="docs/lang/ru.md">Русский</a> · <a href="docs/lang/tr.md">Türkçe</a> · <a href="docs/lang/vi.md">Tiếng Việt</a> · <a href="docs/lang/ar.md">العربية</a> · <a href="docs/lang/fa.md">فارسی</a></p>
-
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="branding/xtrim-dark.png">
@@ -9,15 +7,13 @@
 
 <h1 align="center">Xtrim Pro</h1>
 
-<p align="center">Switch between a proxy and a VPN, watch live traffic and find network bottlenecks on your Mac.</p>
+<p align="center" dir="ltr"><strong>English</strong> · <a href="docs/lang/zh-Hans.md">简体中文</a> · <a href="docs/lang/zh-Hant.md">繁體中文</a> · <a href="docs/lang/ja.md">日本語</a> · <a href="docs/lang/ko.md">한국어</a> · <a href="docs/lang/ru.md">Русский</a> · <a href="docs/lang/tr.md">Türkçe</a> · <a href="docs/lang/vi.md">Tiếng Việt</a> · <a href="docs/lang/ar.md">العربية</a> · <a href="docs/lang/fa.md">فارسی</a></p>
 
-<p align="center">
-  <a href="https://github.com/Zichao-xu/Xtrim-Pro/releases/latest/download/Xtrim-macOS.dmg"><strong>Download for Mac (DMG)</strong></a> ·
-  <a href="https://github.com/Zichao-xu/Xtrim-Pro/releases/latest">Release notes and checksums</a> ·
-  <a href="https://github.com/Zichao-xu/Xtrim-Pro/issues">Report an issue</a>
-</p>
+Switch between a proxy and a VPN, watch live traffic and find network bottlenecks on your Mac.
 
-<p align="center">Apple silicon · macOS 14 or later</p>
+Apple silicon · macOS 14 or later
+
+<a href="https://github.com/Zichao-xu/Xtrim-Pro/releases/latest/download/Xtrim-macOS.dmg"><strong>Download for Mac (DMG)</strong></a> · <a href="https://github.com/Zichao-xu/Xtrim-Pro/releases/latest">Release notes and checksums</a> · <a href="https://github.com/Zichao-xu/Xtrim-Pro/issues">Report an issue</a>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/images/hud-dark.png">
