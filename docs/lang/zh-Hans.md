@@ -90,4 +90,4 @@ v60 已内置 AXIS v27 引擎。组网还需要[配套的 Apple 芯片内核扩�
 
 [历史版本](../../docs/releases/README.md) · [旧问题编号对照](../../docs/issues.md) · [第三方许可与对应源码](../../components/README.md) · [跨平台版 Xtrim](https://github.com/Zichao-xu/Xtrim)
 
-Xtrim Pro 后续版本的自有代码闭源开发。旧版已授予的 Apache 2.0 许可继续有效。
+Xtrim Pro 是闭源软件。本仓库提供应用下载、问题反馈和开源组件源码。

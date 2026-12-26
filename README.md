@@ -90,4 +90,4 @@ When reporting an issue, include the app and macOS versions and steps to reprodu
 
 [Past releases](docs/releases/README.md) · [Issue number changes](docs/issues.md) · [Third-party licenses and source](components/README.md) · [Xtrim for other platforms](https://github.com/Zichao-xu/Xtrim)
 
-Future versions of Xtrim Pro will be closed source. Existing Apache 2.0 licenses for earlier versions remain in effect.
+Xtrim Pro is closed-source software. This repository provides downloads, issue tracking and source code for open-source components.

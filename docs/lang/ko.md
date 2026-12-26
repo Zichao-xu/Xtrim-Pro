@@ -90,4 +90,4 @@ v60에는 AXIS v27 엔진이 포함되어 있습니다. 메시에는 [Apple Sili
 
 [이전 버전](../../docs/releases/README.md) · [이전 이슈 번호 대조표](../../docs/issues.md) · [타사 라이선스 및 소스 코드](../../components/README.md) · [다른 플랫폼용 Xtrim](https://github.com/Zichao-xu/Xtrim)
 
-앞으로 Xtrim Pro의 자체 코드는 비공개로 개발합니다. 이전 버전에 부여된 Apache 2.0 라이선스는 계속 유효합니다.
+Xtrim Pro는 비공개 소프트웨어입니다. 이 저장소에서 앱을 다운로드하고 문제를 신고하며 오픈 소스 구성 요소의 소스 코드를 확인할 수 있습니다.

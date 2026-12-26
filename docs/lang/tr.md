@@ -90,4 +90,4 @@ Sorun bildirirken uygulama ve macOS sürümlerini, sorunu tekrarlama adımların
 
 [Önceki sürümler](../../docs/releases/README.md) · [Eski ve yeni sorun numaraları](../../docs/issues.md) · [Üçüncü taraf lisansları ve kaynak kodları](../../components/README.md) · [Diğer platformlar için Xtrim](https://github.com/Zichao-xu/Xtrim)
 
-Xtrim Pro’nun yeni özel kodu kapalı kaynak olarak geliştirilmektedir. Önceki sürümler için verilen Apache 2.0 lisansları geçerliliğini korur.
+Xtrim Pro kapalı kaynaklı bir uygulamadır. Bu depodan uygulamayı indirebilir, sorun bildirebilir ve açık kaynaklı bileşenlerin koduna erişebilirsiniz.

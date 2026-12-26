@@ -90,4 +90,4 @@ v60 には AXIS v27 エンジンが含まれています。メッシュには別
 
 [過去のバージョン](../../docs/releases/README.md) · [旧 Issue 番号の対応表](../../docs/issues.md) · [第三者ライセンスとソースコード](../../components/README.md) · [他の環境向けの Xtrim](https://github.com/Zichao-xu/Xtrim)
 
-今後の Xtrim Pro 独自コードは非公開で開発します。既存の Apache 2.0 ライセンスは引き続き有効です。
+Xtrim Pro はクローズドソースのアプリです。このリポジトリでは、アプリのダウンロード、問題の報告、オープンソースコンポーネントのソースコードの入手ができます。

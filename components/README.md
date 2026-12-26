@@ -1,5 +1,7 @@
 # Xtrim Pro 组件与许可
 
+Xtrim Pro 的自有应用代码采用闭源开发。此页列出历史授权和随应用分发的组件许可。
+
 先前按 [Apache 2.0](Apache-2.0.txt) 发布的应用代码保留原授权。第三方组件适用各自许可。历史版的 AXIS 组件见 [MIT 许可](AXIS-MIT.txt) 及 [AXIS 源码](https://github.com/Zichao-xu/AXIS)。
 
 ## mihomo

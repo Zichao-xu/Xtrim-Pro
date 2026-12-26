@@ -90,4 +90,4 @@ Khi báo lỗi, hãy ghi rõ phiên bản ứng dụng, phiên bản macOS và c
 
 [Các bản trước](../../docs/releases/README.md) · [Đối chiếu mã vấn đề](../../docs/issues.md) · [Giấy phép và mã nguồn bên thứ ba](../../components/README.md) · [Xtrim cho nền tảng khác](https://github.com/Zichao-xu/Xtrim)
 
-Mã riêng của Xtrim Pro trong các phiên bản mới được phát triển dưới dạng mã nguồn đóng. Giấy phép Apache 2.0 đã cấp cho các phiên bản trước vẫn có hiệu lực.
+Xtrim Pro là phần mềm nguồn đóng. Tại đây bạn có thể tải ứng dụng, báo lỗi và lấy mã nguồn của các thành phần nguồn mở.
