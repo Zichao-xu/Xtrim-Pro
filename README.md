@@ -1,3 +1,5 @@
+<p align="center" dir="ltr"><strong>English</strong> · <a href="docs/lang/zh-Hans.md">简体中文</a> · <a href="docs/lang/zh-Hant.md">繁體中文</a> · <a href="docs/lang/ja.md">日本語</a> · <a href="docs/lang/ko.md">한국어</a> · <a href="docs/lang/ru.md">Русский</a> · <a href="docs/lang/tr.md">Türkçe</a> · <a href="docs/lang/vi.md">Tiếng Việt</a> · <a href="docs/lang/ar.md">العربية</a> · <a href="docs/lang/fa.md">فارسی</a></p>
+
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="branding/xtrim-dark.png">
@@ -7,85 +9,85 @@
 
 <h1 align="center">Xtrim Pro</h1>
 
-<p align="center">在 Mac 上切换代理与 VPN，查看实时流量，排查网络瓶颈。</p>
+<p align="center">Switch between a proxy and a VPN, watch live traffic and find network bottlenecks on your Mac.</p>
 
 <p align="center">
-  <a href="https://github.com/Zichao-xu/Xtrim-Pro/releases/latest/download/Xtrim-macOS.dmg"><strong>下载 Mac 版（DMG）</strong></a> ·
-  <a href="https://github.com/Zichao-xu/Xtrim-Pro/releases/latest">更新说明与校验值</a> ·
-  <a href="https://github.com/Zichao-xu/Xtrim-Pro/issues">反馈问题</a>
+  <a href="https://github.com/Zichao-xu/Xtrim-Pro/releases/latest/download/Xtrim-macOS.dmg"><strong>Download for Mac (DMG)</strong></a> ·
+  <a href="https://github.com/Zichao-xu/Xtrim-Pro/releases/latest">Release notes and checksums</a> ·
+  <a href="https://github.com/Zichao-xu/Xtrim-Pro/issues">Report an issue</a>
 </p>
 
-<p align="center">Apple 芯片（M 系列） · macOS 14 及以上</p>
+<p align="center">Apple silicon · macOS 14 or later</p>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/images/hud-dark.png">
-  <img src="docs/images/hud-light.png" alt="链路舞台显示最近 30 秒的收发速率、握手和连接恢复记录">
+  <img src="docs/images/hud-light.png" alt="Upload and download speeds, handshakes and connection recovery over the last 30 seconds">
 </picture>
 
-<p align="center"><a href="docs/images/hud-motion.mp4">观看 10 秒演示</a> · 图中使用模拟数据</p>
+<p align="center"><a href="docs/images/hud-motion.mp4">Watch the 10-second demo</a> · Simulated traffic</p>
 
-## 开始使用
+## Get started
 
-> **安装前请留意**　当前版本尚未使用 Apple Developer ID 签名和公证。本机控制接口未验证调用者身份，其他本机用户或进程也可能控制连接。建议只在可信的个人 Mac 上使用。
+> **Before installing** — This build has no Apple Developer ID signature or notarization. The local control interface does not authenticate callers. Other users or processes on your Mac could control the connection. Use it only on a trusted personal Mac.
 
-1. 打开 DMG，将 **Xtrim.app** 拖入「应用程序」。首次启动时，按提示授权安装后台服务。
-2. 按下表选择一种连接方式。你需要自备代理配置或 AXIS 网络。
-3. 在「VPN」中连接，访问目标网站或设备，确认可用后再按需开启自动连接。
+1. Open the DMG and drag **Xtrim.app** to Applications. On first launch, authorize the background service.
+2. Choose a setup below. You’ll need your own proxy configuration or AXIS network.
+3. Connect in VPN and try the site or device you need. Enable automatic connection only after that works.
 
-| 你已有的网络 | 如何连接 |
+| If you have | How to connect |
 | --- | --- |
-| 路由器上的 mihomo、OpenClash 或 Nikki | 在「面板 → 设置 → 路由器」通过 SSH 同步配置，再到「VPN」选择 **mihomo**。 |
-| 已配对的 AXIS 隧道 | 在「配置」导入 `.conf` 文件，再到「VPN」选择 **AXIS**。 |
-| AXIS 组网（实验性） | 安装匹配的内核扩展后，在「VPN → AXIS」查看设备。可以只访问组网设备，也可以选一台作为上网出口。 |
+| A router running mihomo, OpenClash or Nikki | Sync the configuration over SSH in Panel → Settings → Router. Select mihomo in VPN. |
+| A paired AXIS tunnel | Import your `.conf` file in Profiles. Select AXIS in VPN. |
+| An AXIS mesh (experimental) | Install the matching kernel extension. Open VPN → AXIS to reach other devices or choose one as your internet exit. |
 
-**AXIS 和 mihomo 一次只能启用一个。** 当前 AXIS 组网出口接管 IPv4 和系统 DNS，IPv6 仍走本地网络。
+Only one of AXIS and mihomo can be active at a time. An AXIS mesh exit routes IPv4 and system DNS. IPv6 stays on your local connection.
 
 <details>
-<summary>v60 使用 AXIS 组网需要安装什么？</summary>
+<summary>What does AXIS mesh require in v60?</summary>
 
-v60 已内置 AXIS v27 引擎。组网还需要[配套的 Apple 芯片内核扩展](https://github.com/Zichao-xu/Xtrim-Pro/releases/tag/v56)。安装扩展需要降低 Mac 的系统安全设置，请先阅读包内说明。只使用 mihomo 时无需安装扩展。
+v60 includes the AXIS v27 engine. Mesh also requires the [Apple silicon kernel extension](https://github.com/Zichao-xu/Xtrim-Pro/releases/tag/v56). Installing it lowers your Mac’s security settings. Read the included instructions first. You can use mihomo without it.
 
 </details>
 
-## 常用功能
+## Features
 
-| 入口 | 用途 |
+| Tool | What you can do |
 | --- | --- |
-| 链路舞台 | 回看最近 30 秒的收发速率、握手和恢复记录。点击曲线可固定某次采样。 |
-| 面板 | 切换代理节点，查看策略组、订阅和域名规则。 |
-| 测速台 | 从 Mac、路由器或 SSH 主机发起测速，用 iperf3 比较两台设备间的吞吐量。 |
-| 守护 | 在受信任网络中保持断开，离开后按设置自动连接。 |
-| 纯良 | 没有可用出口时，只放行国内、局域网和放行名单中的流量。检测到网关透明代理时也可能保持休眠。 |
-| 局域网传输 | 与兼容 LocalSend 的设备互传文件，接收前需要确认。 |
+| Link stage | Review the last 30 seconds of traffic, handshakes and recovery events. Click the graph to pin a sample. |
+| Panel | Switch proxy nodes and review policy groups, subscriptions and domain rules. |
+| Speed Test | Run tests from your Mac, router or SSH host. Compare throughput between two devices with iperf3. |
+| Guard | Stay disconnected on trusted networks and connect automatically elsewhere according to your settings. |
+| Purity | Without an exit, allow only local traffic, destinations in China’s IP ranges and your allowlist. Protection may stay idle if a transparent proxy is detected at the gateway. |
+| File transfer | Exchange files with LocalSend-compatible devices. Confirm incoming transfers before receiving files. |
 
-## 常见问题
+## Frequently asked questions
 
 <details>
-<summary>为什么退出应用后仍然连接？</summary>
+<summary>Why am I still connected after quitting?</summary>
 
-后台服务独立运行。要断开连接并关闭自动守护，请先在应用内点「停止」，再退出。连接状态在 Xtrim 内查看。
+The background service runs independently. Click Stop before quitting to disconnect and turn off Guard. Check the connection status in Xtrim.
 
 </details>
 
 <details>
-<summary>如何更新或卸载？</summary>
+<summary>How do I update or uninstall?</summary>
 
-- **更新**　先点「停止」并退出，再用新版替换「应用程序」中的 Xtrim.app。重新打开后，按提示更新后台服务。
-- **卸载**　先停止连接，在「设置 → 后台服务」中点「卸载」，再移除应用。用户配置和已接收的文件会保留。
+- **Update** — Click Stop and quit. Replace Xtrim.app in Applications, reopen it and follow the prompts to update the background service.
+- **Uninstall** — Stop the connection. Choose Settings → Background Service → Uninstall, then remove the app. Your profiles and received files stay on the Mac.
 
 </details>
 
 <details>
-<summary>哪些数据会离开本机？</summary>
+<summary>What data leaves my Mac?</summary>
 
-配置保存在本机。连接时会访问你指定的服务器和控制器。代理概览默认通过外部服务查询公网 IP、检测连通性，可以关闭自动检测。后台会在局域网内发现设备，可在设置中关闭文件接收。
+Profiles stay on your Mac. Xtrim contacts the servers and controllers you specify. By default, the proxy overview uses external services to check your public IP and connectivity. You can turn off automatic checks. Device discovery runs on the local network. You can disable file reception in Settings.
 
-反馈问题时，请附上应用版本、macOS 版本和复现步骤。请先从日志中移除私钥、控制器密钥和个人地址，勿上传完整配置。
+When reporting an issue, include the app and macOS versions and steps to reproduce it. Remove private keys, controller secrets and personal addresses from logs. Never post a full configuration.
 
 </details>
 
-## 相关链接
+## Links
 
-[历史版本](docs/releases/README.md) · [旧问题编号对照](docs/issues.md) · [第三方许可与对应源码](components/README.md) · [跨平台版 Xtrim](https://github.com/Zichao-xu/Xtrim)
+[Past releases](docs/releases/README.md) · [Issue number changes](docs/issues.md) · [Third-party licenses and source](components/README.md) · [Xtrim for other platforms](https://github.com/Zichao-xu/Xtrim)
 
-Xtrim Pro 后续版本的自有代码闭源开发。旧版已授予的 Apache 2.0 许可继续有效。
+Future versions of Xtrim Pro will be closed source. Existing Apache 2.0 licenses for earlier versions remain in effect.
