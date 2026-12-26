@@ -221,6 +221,8 @@ xtrim-pro mihomo sync                 # 从路由器同步 mihomo 配置
 
 [v60 发布说明](docs/releases/v60.md) · [v59](docs/releases/v59.md) · [v58](docs/releases/v58.zh-CN.md)
 
+[查看迁移前后的问题编号](docs/issues.md)
+
 ## 授权与开源组件
 
 这里提供 Xtrim Pro 的下载、更新记录和问题反馈。后续版本的自有应用代码采用闭源开发。已按 Apache 2.0 发布的代码保留原有授权。迁移后的版本标签指向公开的发布资料，GitHub 自动生成的源码包仅含此仓库内容。

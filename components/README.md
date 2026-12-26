@@ -19,3 +19,9 @@ test -x "$out/internal/mihomo/bin/mihomo-darwin-arm64"
 ```
 
 也可解压基础源码，按脚本中的补丁和 Go 构建步骤手动编译。历史版本的构建日期可能不同。
+
+## 其他依赖
+
+- [Go 许可](Go.txt) 和 [Go 模块声明](Go-modules.txt) 对应当前 Mac 后台服务与命令行程序。
+- [HCL v1.0.0 源码](hcl-v1.0.0.tar.gz) 按 MPL 2.0 提供，未作修改。
+- 测速工具使用 [iperf3](https://github.com/esnet/iperf/blob/master/LICENSE) 的[预构建版本](https://github.com/userdocs/iperf3-static/releases/tag/3.22)。

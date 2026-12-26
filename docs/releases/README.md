@@ -2,7 +2,15 @@
 
 [最新正式版](https://github.com/Zichao-xu/Xtrim-Pro/releases/latest) · [返回首页](../../README.md)
 
-以下为拆分前的 Mac 版本，按原始发布日期（UTC）排列。点击版本号查看发布说明和附件。
+迁移后 GitHub 显示的是重新发布的时间。以下为历代 Mac 版本，按原始发布日期（UTC）排列。点击版本号查看发布说明和附件。
+
+## Xtrim Pro
+
+| 版本 | 原始发布日期（UTC） |
+| --- | --- |
+| [v60](https://github.com/Zichao-xu/Xtrim-Pro/releases/tag/v60) | 2026-12-25 |
+| [v59](https://github.com/Zichao-xu/Xtrim-Pro/releases/tag/v59) | 2026-12-25 |
+| [v58](https://github.com/Zichao-xu/Xtrim-Pro/releases/tag/v58) | 2026-12-24 |
 
 ## Xtrim
 
