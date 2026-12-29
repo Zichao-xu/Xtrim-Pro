@@ -6,6 +6,7 @@ Select a version for release notes and downloads. Historical dates reflect the o
 
 | Version | Original release date (UTC) |
 | --- | --- |
+| [v63](https://github.com/Zichao-xu/Xtrim-Pro/releases/tag/v63) · [简体中文](v63.zh-CN.md) | 2026-12-29 |
 | [v61](https://github.com/Zichao-xu/Xtrim-Pro/releases/tag/v61) · [简体中文](v61.zh-CN.md) | 2026-12-29 |
 | [v60](https://github.com/Zichao-xu/Xtrim-Pro/releases/tag/v60) | 2026-12-25 |
 | [v59](https://github.com/Zichao-xu/Xtrim-Pro/releases/tag/v59) | 2026-12-25 |

@@ -26,7 +26,7 @@ Apple çipli Mac · macOS 14 veya üzeri
 
 > **Kurulumdan önce** — Bu sürüm Apple Developer ID ile imzalanmamış ve Apple tarafından noter onayı almamıştır. Yerel denetim arayüzü çağrı yapanın kimliğini doğrulamaz. Mac’teki diğer kullanıcılar veya işlemler bağlantıyı yönetebilir. Yalnızca güvendiğiniz kişisel Mac’inizde kullanın.
 
-**Pro v61’de bağımsız AXIS profilleri ve Mesh için [Mac’e yönelik Xtrim v65 komut satırı aracını](https://github.com/Zichao-xu/Xtrim/releases/download/v65/xtrim-darwin-arm64.zip) ayrıca kurun.** Güncellemeden önce eski bağlantıyı kesip Pro’dan çıkın. [Sağlama toplamını](https://github.com/Zichao-xu/Xtrim/releases/download/v65/SHA256SUMS) doğrulayın, arşivi açın ve dosyaları çıkardığınız klasörde `sudo ./xtrim install` komutunu çalıştırın. Yalnızca mihomo kullanıyorsanız bu adımı atlayın.
+**Pro v63’de bağımsız AXIS profilleri ve Mesh için [Mac’e yönelik Xtrim v65 komut satırı aracını](https://github.com/Zichao-xu/Xtrim/releases/download/v65/xtrim-darwin-arm64.zip) ayrıca kurun.** Güncellemeden önce eski bağlantıyı kesip Pro’dan çıkın. [Sağlama toplamını](https://github.com/Zichao-xu/Xtrim/releases/download/v65/SHA256SUMS) doğrulayın, arşivi açın ve dosyaları çıkardığınız klasörde `sudo ./xtrim install` komutunu çalıştırın. Yalnızca mihomo kullanıyorsanız bu adımı atlayın.
 
 1. DMG dosyasını açıp **Xtrim.app** dosyasını Uygulamalar klasörüne sürükleyin. İlk açılışta arka plan hizmetinin kurulmasına izin verin.
 2. Aşağıdan bir bağlantı yöntemi seçin. Kendi proxy yapılandırmanıza veya AXIS ağınıza ihtiyacınız var.
@@ -41,7 +41,7 @@ Apple çipli Mac · macOS 14 veya üzeri
 AXIS ve mihomo aynı anda çalışamaz. AXIS ağ çıkışı IPv4 trafiğini ve sistem DNS sorgularını yönlendirir. IPv6 yerel bağlantınızı kullanmaya devam eder.
 
 <details open>
-<summary>v60’ın yerleşik Mesh ağından Pro v61’e geçiş</summary>
+<summary>v60’ın yerleşik Mesh ağından Pro v63’e geçiş</summary>
 
 Ayrı kurduğunuz Xtrim ile ağa zaten katıldıysanız üyeliğinizi koruyabilirsiniz. Yalnızca Pro v60’ın yerleşik Mesh ağını kullandıysanız yöneticiden yeni bir davet isteyin ve Xtrim ile yeniden katılın. Eski ağın yöneticisiyseniz Xtrim’de ağı yeniden oluşturun ve cihazları davet edin.
 

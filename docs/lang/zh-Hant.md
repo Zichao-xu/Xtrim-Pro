@@ -26,7 +26,7 @@ Apple 晶片（M 系列） · macOS 14 或以上版本
 
 > **安裝前請留意**　目前版本尚未以 Apple Developer ID 簽署，也未經 Apple 公證。本機控制介面不驗證呼叫者身分，其他使用者或程式也可能控制連線。建議只在可信任的個人 Mac 上使用。
 
-**Pro v61 的 AXIS 獨立設定和組網都需要另行安裝 [Xtrim v65 的 Mac 命令列程式](https://github.com/Zichao-xu/Xtrim/releases/download/v65/xtrim-darwin-arm64.zip)。** 升級前請先中斷舊連線並結束 Pro。核對[檢查碼](https://github.com/Zichao-xu/Xtrim/releases/download/v65/SHA256SUMS)，解壓縮後在程式所在目錄執行 `sudo ./xtrim install`。只使用 mihomo 可略過這一步。
+**Pro v63 的 AXIS 獨立設定和組網都需要另行安裝 [Xtrim v65 的 Mac 命令列程式](https://github.com/Zichao-xu/Xtrim/releases/download/v65/xtrim-darwin-arm64.zip)。** 升級前請先中斷舊連線並結束 Pro。核對[檢查碼](https://github.com/Zichao-xu/Xtrim/releases/download/v65/SHA256SUMS)，解壓縮後在程式所在目錄執行 `sudo ./xtrim install`。只使用 mihomo 可略過這一步。
 
 1. 開啟 DMG，將 **Xtrim.app** 拖入「應用程式」。首次啟動時，依提示授權安裝背景服務。
 2. 依下表選擇連線方式。請自備代理設定或 AXIS 網路。
@@ -41,7 +41,7 @@ Apple 晶片（M 系列） · macOS 14 或以上版本
 AXIS 和 mihomo 每次只能啟用一個。AXIS 組網出口會接管 IPv4 和系統 DNS，IPv6 仍使用本機網路。
 
 <details open>
-<summary>從 v60 內建組網升級至 Pro v61</summary>
+<summary>從 v60 內建組網升級至 Pro v63</summary>
 
 若已透過獨立的 Xtrim 加入網路，可沿用現有成員資格。若僅使用過 Pro v60 內建組網，請向管理員索取新邀請，並在 Xtrim 中重新加入。原網路的管理員需在 Xtrim 中重新建立網路並邀請裝置。
 

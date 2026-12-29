@@ -26,7 +26,7 @@ Apple Silicon · macOS 14 이상
 
 > **설치 전 확인** — 현재 빌드는 Apple Developer ID 서명과 Apple 공증을 받지 않았습니다. 로컬 제어 인터페이스가 호출자를 인증하지 않아 같은 Mac의 다른 사용자나 프로세스도 연결을 제어할 수 있습니다. 신뢰할 수 있는 개인용 Mac에서만 사용하세요.
 
-**Pro v61에서 AXIS 개별 프로필이나 메시를 사용하려면 [Mac용 Xtrim v65 명령줄 도구](https://github.com/Zichao-xu/Xtrim/releases/download/v65/xtrim-darwin-arm64.zip)를 별도로 설치하세요.** 업데이트할 때는 기존 연결을 끊고 Pro를 먼저 종료하세요. [체크섬](https://github.com/Zichao-xu/Xtrim/releases/download/v65/SHA256SUMS)을 확인하고 압축을 푼 폴더에서 `sudo ./xtrim install`을 실행하세요. mihomo만 사용한다면 이 단계는 건너뛰세요.
+**Pro v63에서 AXIS 개별 프로필이나 메시를 사용하려면 [Mac용 Xtrim v65 명령줄 도구](https://github.com/Zichao-xu/Xtrim/releases/download/v65/xtrim-darwin-arm64.zip)를 별도로 설치하세요.** 업데이트할 때는 기존 연결을 끊고 Pro를 먼저 종료하세요. [체크섬](https://github.com/Zichao-xu/Xtrim/releases/download/v65/SHA256SUMS)을 확인하고 압축을 푼 폴더에서 `sudo ./xtrim install`을 실행하세요. mihomo만 사용한다면 이 단계는 건너뛰세요.
 
 1. DMG를 열고 **Xtrim.app**을 응용 프로그램 폴더로 드래그하세요. 처음 실행할 때 안내에 따라 백그라운드 서비스 설치를 허용하세요.
 2. 아래에서 연결 방식을 선택하세요. 프록시 설정이나 AXIS 네트워크를 직접 준비해야 합니다.
@@ -41,7 +41,7 @@ Apple Silicon · macOS 14 이상
 AXIS와 mihomo 중 하나만 활성화할 수 있습니다. AXIS 메시 출구는 IPv4와 시스템 DNS를 처리합니다. IPv6는 기존 로컬 연결을 사용합니다.
 
 <details open>
-<summary>v60 내장 메시에서 Pro v61로 이전하기</summary>
+<summary>v60 내장 메시에서 Pro v63로 이전하기</summary>
 
 별도 설치한 Xtrim에서 이미 네트워크에 가입했다면 그대로 사용할 수 있습니다. Pro v60 내장 메시만 사용한 경우 관리자에게 새 초대를 요청하고 Xtrim에서 다시 가입하세요. 기존 네트워크의 관리자는 Xtrim에서 네트워크를 다시 만들고 기기를 초대하세요.
 
