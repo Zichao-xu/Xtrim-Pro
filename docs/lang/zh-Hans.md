@@ -26,6 +26,8 @@ Apple 芯片（M 系列） · macOS 14 及以上
 
 > **安装前请留意**　当前版本尚未使用 Apple Developer ID 签名和公证。本机控制接口未验证调用者身份，其他本机用户或进程也可能控制连接。建议只在可信的个人 Mac 上使用。
 
+**Pro v61 的 AXIS 独立配置和组网都需要另装 [Xtrim v65 的 Mac 命令行程序](https://github.com/Zichao-xu/Xtrim/releases/download/v65/xtrim-darwin-arm64.zip)。** 升级前请先断开旧连接并退出 Pro。核对[校验和](https://github.com/Zichao-xu/Xtrim/releases/download/v65/SHA256SUMS)，解压后在程序所在目录运行 `sudo ./xtrim install`。只用 mihomo 可跳过这一步。
+
 1. 打开 DMG，将 **Xtrim.app** 拖入「应用程序」。首次启动时，按提示授权安装后台服务。
 2. 按下表选择一种连接方式。你需要自备代理配置或 AXIS 网络。
 3. 在「VPN」中连接，访问目标网站或设备，确认可用后再按需开启自动连接。
@@ -33,15 +35,17 @@ Apple 芯片（M 系列） · macOS 14 及以上
 | 你已有的网络 | 如何连接 |
 | --- | --- |
 | 路由器上的 mihomo、OpenClash 或 Nikki | 在「面板 → 设置 → 路由器」通过 SSH 同步配置，再到「VPN」选择 mihomo。 |
-| 已配对的 AXIS 隧道 | 在「配置」导入 `.conf` 文件，再到「VPN」选择 AXIS。 |
-| AXIS 组网（实验性） | 安装匹配的内核扩展后，在「VPN → AXIS」查看设备。可以只访问组网设备，也可以选一台作为上网出口。 |
+| 已配对的 AXIS 隧道 | 在「配置」导入 `.conf` 文件，再到「VPN」选择 AXIS。 用户态无需安装内核扩展。 |
+| AXIS 组网（实验性） | 安装[同版 v65 内核扩展](https://github.com/Zichao-xu/Xtrim/releases/download/v65/axis-kext-darwin-arm64.zip)需要降低 Mac 的系统安全性，请先阅读包内说明。在「VPN → AXIS」中访问组网设备，或选择获授权的设备作为上网出口。 |
 
 AXIS 和 mihomo 一次只能启用一个。当前 AXIS 组网出口接管 IPv4 和系统 DNS，IPv6 仍走本地网络。
 
-<details>
-<summary>v60 使用 AXIS 组网需要安装什么？</summary>
+<details open>
+<summary>从 v60 内置组网升级到 Pro v61</summary>
 
-v60 已内置 AXIS v27 引擎。组网还需要[配套的 Apple 芯片内核扩展](https://github.com/Zichao-xu/Xtrim-Pro/releases/tag/v56)。安装扩展需要降低 Mac 的系统安全设置，请先阅读包内说明。只使用 mihomo 时无需安装扩展。
+已通过独立的 Xtrim 加入网络，可沿用现有成员资格。只用过 Pro v60 内置组网的用户，需要向管理员索取新邀请并在 Xtrim 中重新加入。原网络的管理员需在 Xtrim 中重新建网并邀请设备。
+
+建网或加入后，Xtrim 会自动连接。用 Pro 连接前，先在 Xtrim 中断开普通连接，或运行 `sudo /Library/Xtrim/xtrim down`。Pro 接管后，即使 Mac 重启，普通连接也会保持关闭，直到你手动开启。
 
 </details>
 
@@ -53,7 +57,7 @@ v60 已内置 AXIS v27 引擎。组网还需要[配套的 Apple 芯片内核扩�
 | 面板 | 切换代理节点，查看策略组、订阅和域名规则。 |
 | 测速 | 从 Mac、路由器或 SSH 主机发起测速，用 iperf3 比较两台设备间的吞吐量。 |
 | 守护 | 在受信任网络中保持断开，离开后按设置自动连接。 |
-| 纯良 | 没有可用出口时，只放行中国 IP 地址段、局域网和放行名单中的流量。检测到网关透明代理时也可能保持休眠。 |
+| 纯良 | 切换出口期间，物理网卡继续受保护。只有受信任且已确认代理可用的网关才能按例外规则直连。 |
 | 局域网传输 | 与兼容 LocalSend 的设备互传文件，接收前需要确认。 |
 
 ## 常见问题
@@ -61,7 +65,7 @@ v60 已内置 AXIS v27 引擎。组网还需要[配套的 Apple 芯片内核扩�
 <details>
 <summary>为什么退出应用后仍然连接？</summary>
 
-后台服务独立运行。要断开连接并关闭自动守护，请先在应用内点「停止」，再退出。连接状态在 Xtrim 内查看。
+后台服务独立运行。要断开连接并关闭自动守护，请先在应用内点「停止」，再退出。连接状态在 Xtrim Pro 内查看。
 
 </details>
 

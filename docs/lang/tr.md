@@ -26,6 +26,8 @@ Apple çipli Mac · macOS 14 veya üzeri
 
 > **Kurulumdan önce** — Bu sürüm Apple Developer ID ile imzalanmamış ve Apple tarafından noter onayı almamıştır. Yerel denetim arayüzü çağrı yapanın kimliğini doğrulamaz. Mac’teki diğer kullanıcılar veya işlemler bağlantıyı yönetebilir. Yalnızca güvendiğiniz kişisel Mac’inizde kullanın.
 
+**Pro v61’de bağımsız AXIS profilleri ve Mesh için [Mac’e yönelik Xtrim v65 komut satırı aracını](https://github.com/Zichao-xu/Xtrim/releases/download/v65/xtrim-darwin-arm64.zip) ayrıca kurun.** Güncellemeden önce eski bağlantıyı kesip Pro’dan çıkın. [Sağlama toplamını](https://github.com/Zichao-xu/Xtrim/releases/download/v65/SHA256SUMS) doğrulayın, arşivi açın ve dosyaları çıkardığınız klasörde `sudo ./xtrim install` komutunu çalıştırın. Yalnızca mihomo kullanıyorsanız bu adımı atlayın.
+
 1. DMG dosyasını açıp **Xtrim.app** dosyasını Uygulamalar klasörüne sürükleyin. İlk açılışta arka plan hizmetinin kurulmasına izin verin.
 2. Aşağıdan bir bağlantı yöntemi seçin. Kendi proxy yapılandırmanıza veya AXIS ağınıza ihtiyacınız var.
 3. VPN bölümünde bağlanıp hedef siteye veya cihaza erişmeyi deneyin. Çalıştığını doğruladıktan sonra isterseniz otomatik bağlantıyı açın.
@@ -33,15 +35,17 @@ Apple çipli Mac · macOS 14 veya üzeri
 | Mevcut kurulum | Bağlanma yöntemi |
 | --- | --- |
 | Yönlendiricide mihomo, OpenClash veya Nikki | Panel → Ayarlar → Yönlendirici bölümünde ayarları SSH ile eşitleyin. VPN bölümünde mihomo’yu seçin. |
-| Eşleştirilmiş AXIS tüneli | Profiller bölümünde `.conf` dosyasını içe aktarın. VPN bölümünde AXIS’i seçin. |
-| AXIS örgü ağı (deneysel) | Uyumlu çekirdek uzantısını kurup VPN → AXIS bölümünü açın. Ağdaki cihazlara erişebilir veya birini internet çıkışı olarak seçebilirsiniz. |
+| Eşleştirilmiş AXIS tüneli | Profiller bölümünde `.conf` dosyasını içe aktarın. VPN bölümünde AXIS’i seçin. Kullanıcı alanı modunda çekirdek uzantısı gerekmez. |
+| AXIS örgü ağı (deneysel) | [Aynı v65 sürümünün çekirdek uzantısını](https://github.com/Zichao-xu/Xtrim/releases/download/v65/axis-kext-darwin-arm64.zip) kurmak için Mac’in güvenlik düzeyini düşürmeniz gerekir. Önce paketteki yönergeleri okuyun. VPN → AXIS bölümünde cihazlara erişin veya izin verilen bir cihazı internet çıkışı olarak seçin. |
 
 AXIS ve mihomo aynı anda çalışamaz. AXIS ağ çıkışı IPv4 trafiğini ve sistem DNS sorgularını yönlendirir. IPv6 yerel bağlantınızı kullanmaya devam eder.
 
-<details>
-<summary>v60’ta AXIS örgü ağı için ne kurmalıyım?</summary>
+<details open>
+<summary>v60’ın yerleşik Mesh ağından Pro v61’e geçiş</summary>
 
-v60, AXIS v27 motorunu içerir. Örgü ağı için ayrıca [Apple çipli Mac’lere yönelik çekirdek uzantısı](https://github.com/Zichao-xu/Xtrim-Pro/releases/tag/v56) gerekir. Kurulum Mac’in güvenlik düzeyini düşürmeyi gerektirir. Önce paketteki açıklamaları okuyun. Yalnızca mihomo kullanıyorsanız uzantı gerekmez.
+Ayrı kurduğunuz Xtrim ile ağa zaten katıldıysanız üyeliğinizi koruyabilirsiniz. Yalnızca Pro v60’ın yerleşik Mesh ağını kullandıysanız yöneticiden yeni bir davet isteyin ve Xtrim ile yeniden katılın. Eski ağın yöneticisiyseniz Xtrim’de ağı yeniden oluşturun ve cihazları davet edin.
+
+Bir ağ oluşturduğunuzda veya ağa katıldığınızda Xtrim otomatik olarak bağlanır. Pro ile bağlanmadan önce Xtrim’de normal bağlantıyı kesin veya `sudo /Library/Xtrim/xtrim down` komutunu çalıştırın. Pro devraldıktan sonra siz tekrar başlatana kadar normal bağlantı, Mac yeniden başlatıldığında da kapalı kalır.
 
 </details>
 
@@ -53,7 +57,7 @@ v60, AXIS v27 motorunu içerir. Örgü ağı için ayrıca [Apple çipli Mac’l
 | Panel | Proxy düğümlerini değiştirin, ilke gruplarını, abonelikleri ve alan adı kurallarını inceleyin. |
 | Hız testi | Mac, yönlendirici veya SSH sunucusundan test başlatın. İki cihaz arasındaki veri aktarım hızını iperf3 ile karşılaştırın. |
 | Koruma | Güvenilir ağlarda bağlantı kapalı kalır. Diğer ağlarda ayarlarınıza göre otomatik bağlantı kurulur. |
-| Purity | Çıkış yoksa yalnızca yerel ağa, Çin IP aralıklarına ve izin listesindeki hedeflere trafik geçebilir. Ağ geçidinde şeffaf proxy algılanırsa koruma beklemede kalabilir. |
+| Purity | Çıkışı değiştirirken fiziksel ağ arabirimlerini korur. Doğrudan erişim istisnası yalnızca proxy’nin çalıştığı doğrulanan güvenilir ağ geçitleri için geçerlidir. |
 | Dosya aktarımı | LocalSend uyumlu cihazlarla dosya alışverişi yapın. Gelen dosyalar için onayınız gerekir. |
 
 ## Sık sorulan sorular
@@ -61,7 +65,7 @@ v60, AXIS v27 motorunu içerir. Örgü ağı için ayrıca [Apple çipli Mac’l
 <details>
 <summary>Uygulamadan çıkınca bağlantı neden sürüyor?</summary>
 
-Arka plan hizmeti bağımsız çalışır. Bağlantıyı kesmek ve korumayı kapatmak için çıkmadan önce Durdur’a tıklayın. Bağlantı durumunu Xtrim’de görebilirsiniz.
+Arka plan hizmeti bağımsız çalışır. Bağlantıyı kesmek ve korumayı kapatmak için çıkmadan önce Durdur’a tıklayın. Bağlantı durumunu Xtrim Pro’da görebilirsiniz.
 
 </details>
 

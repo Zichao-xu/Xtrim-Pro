@@ -26,6 +26,8 @@ Apple silicon · macOS 14 or later
 
 > **Before installing** — This build has no Apple Developer ID signature or notarization. The local control interface does not authenticate callers. Other users or processes on your Mac could control the connection. Use it only on a trusted personal Mac.
 
+**AXIS in Pro v61** requires a separate [Xtrim v65 command-line tool for Mac](https://github.com/Zichao-xu/Xtrim/releases/download/v65/xtrim-darwin-arm64.zip) for both profiles and Mesh. If you’re upgrading, stop the old connection and quit Pro first. Check the [download checksum](https://github.com/Zichao-xu/Xtrim/releases/download/v65/SHA256SUMS), unzip the file and run `sudo ./xtrim install` in the extracted folder. Skip this step if you only use mihomo.
+
 1. Open the DMG and drag **Xtrim.app** to Applications. On first launch, authorize the background service.
 2. Choose a setup below. You’ll need your own proxy configuration or AXIS network.
 3. Connect in VPN and try the site or device you need. Enable automatic connection only after that works.
@@ -33,15 +35,17 @@ Apple silicon · macOS 14 or later
 | If you have | How to connect |
 | --- | --- |
 | A router running mihomo, OpenClash or Nikki | Sync the configuration over SSH in Panel → Settings → Router. Select mihomo in VPN. |
-| A paired AXIS tunnel | Import your `.conf` file in Profiles. Select AXIS in VPN. |
-| An AXIS mesh (experimental) | Install the matching kernel extension. Open VPN → AXIS to reach other devices or choose one as your internet exit. |
+| A paired AXIS tunnel | Import your `.conf` file in Profiles. Select AXIS in VPN. Userspace mode works without a kernel extension. |
+| An AXIS mesh (experimental) | Install the [matching v65 kernel extension](https://github.com/Zichao-xu/Xtrim/releases/download/v65/axis-kext-darwin-arm64.zip). This requires reduced Mac security. Read the included instructions first. In VPN → AXIS, reach your devices directly or choose an authorized exit. |
 
 Only one of AXIS and mihomo can be active at a time. An AXIS mesh exit routes IPv4 and system DNS. IPv6 stays on your local connection.
 
-<details>
-<summary>What does AXIS mesh require in v60?</summary>
+<details open>
+<summary>Moving from v60 Mesh to Pro v61</summary>
 
-v60 includes the AXIS v27 engine. Mesh also requires the [Apple silicon kernel extension](https://github.com/Zichao-xu/Xtrim-Pro/releases/tag/v56). Installing it lowers your Mac’s security settings. Read the included instructions first. You can use mihomo without it.
+Keep any membership already set up in standalone Xtrim. If you used only the Mesh built into Pro v60, ask for a new invitation and join again in Xtrim. Administrators should recreate the network and invite their devices.
+
+Creating or joining starts Xtrim’s ordinary connection. Stop it in Xtrim or run `sudo /Library/Xtrim/xtrim down` before connecting from Pro. Once Pro takes over, the ordinary connection stays off across reboots until you explicitly start it again.
 
 </details>
 
@@ -53,7 +57,7 @@ v60 includes the AXIS v27 engine. Mesh also requires the [Apple silicon kernel e
 | Panel | Switch proxy nodes and review policy groups, subscriptions and domain rules. |
 | Speed Test | Run tests from your Mac, router or SSH host. Compare throughput between two devices with iperf3. |
 | Guard | Stay disconnected on trusted networks and connect automatically elsewhere according to your settings. |
-| Purity | Without an exit, allow only local traffic, destinations in China’s IP ranges and your allowlist. Protection may stay idle if a transparent proxy is detected at the gateway. |
+| Purity | Keep protection active on physical network interfaces while switching exits. Only a trusted gateway with a verified proxy can use the direct-access exception. |
 | File transfer | Exchange files with LocalSend-compatible devices. Confirm incoming transfers before receiving files. |
 
 ## Frequently asked questions
@@ -61,7 +65,7 @@ v60 includes the AXIS v27 engine. Mesh also requires the [Apple silicon kernel e
 <details>
 <summary>Why am I still connected after quitting?</summary>
 
-The background service runs independently. Click Stop before quitting to disconnect and turn off Guard. Check the connection status in Xtrim.
+The background service runs independently. Click Stop before quitting to disconnect and turn off Guard. Check the connection status in Xtrim Pro.
 
 </details>
 

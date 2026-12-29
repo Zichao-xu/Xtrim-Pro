@@ -26,6 +26,8 @@ Apple 晶片（M 系列） · macOS 14 或以上版本
 
 > **安裝前請留意**　目前版本尚未以 Apple Developer ID 簽署，也未經 Apple 公證。本機控制介面不驗證呼叫者身分，其他使用者或程式也可能控制連線。建議只在可信任的個人 Mac 上使用。
 
+**Pro v61 的 AXIS 獨立設定和組網都需要另行安裝 [Xtrim v65 的 Mac 命令列程式](https://github.com/Zichao-xu/Xtrim/releases/download/v65/xtrim-darwin-arm64.zip)。** 升級前請先中斷舊連線並結束 Pro。核對[檢查碼](https://github.com/Zichao-xu/Xtrim/releases/download/v65/SHA256SUMS)，解壓縮後在程式所在目錄執行 `sudo ./xtrim install`。只使用 mihomo 可略過這一步。
+
 1. 開啟 DMG，將 **Xtrim.app** 拖入「應用程式」。首次啟動時，依提示授權安裝背景服務。
 2. 依下表選擇連線方式。請自備代理設定或 AXIS 網路。
 3. 在「VPN」中連線，試著開啟目標網站或存取裝置。確認可用後，再視需要開啟自動連線。
@@ -33,15 +35,17 @@ Apple 晶片（M 系列） · macOS 14 或以上版本
 | 現有環境 | 連線方式 |
 | --- | --- |
 | 路由器上的 mihomo、OpenClash 或 Nikki | 在「面板 → 設置 → 路由器」透過 SSH 同步設定，再到「VPN」選擇 mihomo。 |
-| 已配對的 AXIS 通道 | 在「配置」匯入 `.conf` 檔案，再到「VPN」選擇 AXIS。 |
-| AXIS 組網（實驗性） | 安裝相符的核心延伸功能後，在「VPN → AXIS」查看裝置。你可以只存取網路內的裝置，也可以選一台作為網際網路出口。 |
+| 已配對的 AXIS 通道 | 在「配置」匯入 `.conf` 檔案，再到「VPN」選擇 AXIS。 使用者模式無需安裝核心延伸功能。 |
+| AXIS 組網（實驗性） | 安裝[同版 v65 核心延伸功能](https://github.com/Zichao-xu/Xtrim/releases/download/v65/axis-kext-darwin-arm64.zip)需要降低 Mac 的系統安全性，請先閱讀隨附說明。在「VPN → AXIS」存取組網裝置，或選擇已獲授權的裝置作為網際網路出口。 |
 
 AXIS 和 mihomo 每次只能啟用一個。AXIS 組網出口會接管 IPv4 和系統 DNS，IPv6 仍使用本機網路。
 
-<details>
-<summary>v60 使用 AXIS 組網需要安裝什麼？</summary>
+<details open>
+<summary>從 v60 內建組網升級至 Pro v61</summary>
 
-v60 已內建 AXIS v27 引擎。組網另需[適用於 Apple 晶片的核心延伸功能](https://github.com/Zichao-xu/Xtrim-Pro/releases/tag/v56)。安裝時需要降低 Mac 的系統安全性，請先閱讀隨附說明。只使用 mihomo 時無需安裝。
+若已透過獨立的 Xtrim 加入網路，可沿用現有成員資格。若僅使用過 Pro v60 內建組網，請向管理員索取新邀請，並在 Xtrim 中重新加入。原網路的管理員需在 Xtrim 中重新建立網路並邀請裝置。
+
+建立或加入網路後，Xtrim 會自動連線。透過 Pro 連線前，請先在 Xtrim 中中斷一般連線，或執行 `sudo /Library/Xtrim/xtrim down`。Pro 接管後，即使重新開機，一般連線也會保持停用，直到你再次手動啟用。
 
 </details>
 
@@ -53,7 +57,7 @@ v60 已內建 AXIS v27 引擎。組網另需[適用於 Apple 晶片的核心延�
 | 面板 | 切換代理節點，查看策略群組、訂閱和網域規則。 |
 | 測速 | 從 Mac、路由器或 SSH 主機測速，用 iperf3 比較兩台裝置間的傳輸量。 |
 | 守護 | 在信任的網路中保持中斷，離開後依設定自動連線。 |
-| 純良 | 沒有可用出口時，只允許中國 IP 位址範圍、區域網路和允許清單中的流量。偵測到閘道器使用透明代理時，保護功能可能維持休眠。 |
+| 純良 | 切換出口期間，實體網路介面仍受保護。只有受信任且已確認代理可用的閘道器，才能透過例外規則直接連線。 |
 | 區域網路傳輸 | 與相容於 LocalSend 的裝置互傳檔案，接收前需確認。 |
 
 ## 常見問題
@@ -61,7 +65,7 @@ v60 已內建 AXIS v27 引擎。組網另需[適用於 Apple 晶片的核心延�
 <details>
 <summary>為什麼結束應用程式後仍保持連線？</summary>
 
-背景服務會獨立運作。如要中斷連線並關閉守護，請先按「停止」再結束。可在 Xtrim 查看連線狀態。
+背景服務會獨立運作。如要中斷連線並關閉守護，請先按「停止」再結束。可在 Xtrim Pro 查看連線狀態。
 
 </details>
 
