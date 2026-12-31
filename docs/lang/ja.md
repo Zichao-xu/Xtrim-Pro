@@ -26,7 +26,7 @@ Apple シリコン搭載 Mac · macOS 14 以降
 
 > **インストール前に** — 現在のビルドは Apple Developer ID による署名と Apple の公証を受けていません。ローカルの制御インターフェイスには認証がなく、同じ Mac の他のユーザーやプロセスも接続を操作できます。信頼できる個人用 Mac でのみお使いください。
 
-**Pro v63 で AXIS の個別プロファイルやメッシュを使うには、[Mac 用の Xtrim v65 コマンドラインツール](https://github.com/Zichao-xu/Xtrim/releases/download/v65/xtrim-darwin-arm64.zip) を別途インストールしてください。** 更新時は先に接続を切り、Pro を終了します。[チェックサム](https://github.com/Zichao-xu/Xtrim/releases/download/v65/SHA256SUMS)を確認して ZIP を展開し、展開先で `sudo ./xtrim install` を実行します。mihomo だけを使う場合は不要です。
+**Pro v64 で AXIS の個別プロファイルやメッシュを使うには、[Mac 用の Xtrim v65 コマンドラインツール](https://github.com/Zichao-xu/Xtrim/releases/download/v65/xtrim-darwin-arm64.zip) を別途インストールしてください。** 更新時は先に接続を切り、Pro を終了します。[チェックサム](https://github.com/Zichao-xu/Xtrim/releases/download/v65/SHA256SUMS)を確認して ZIP を展開し、展開先で `sudo ./xtrim install` を実行します。mihomo だけを使う場合は不要です。
 
 1. DMG を開き、**Xtrim.app** を「アプリケーション」にドラッグします。初回起動時にバックグラウンドサービスのインストールを許可します。
 2. 以下から接続方法を選びます。プロキシ設定または AXIS ネットワークはご自身で用意してください。
@@ -41,7 +41,7 @@ Apple シリコン搭載 Mac · macOS 14 以降
 AXIS と mihomo は同時に使えません。AXIS メッシュの出口を経由するのは IPv4 とシステム DNS です。IPv6 は引き続きローカル回線を使います。
 
 <details open>
-<summary>v60 内蔵のメッシュから Pro v63 に移行するには</summary>
+<summary>v60 内蔵のメッシュから Pro v64 に移行するには</summary>
 
 単体版 Xtrim で参加済みのネットワークはそのまま使えます。Pro v60 内蔵のメッシュだけを使っていた場合は、管理者に新しい招待を依頼し、Xtrim で参加し直してください。管理者は Xtrim でネットワークを作り直し、各デバイスを招待します。
 

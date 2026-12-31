@@ -26,7 +26,7 @@ Máy Mac dùng chip Apple · macOS 14 trở lên
 
 > **Trước khi cài đặt** — Bản này chưa được ký bằng Apple Developer ID và chưa được Apple công chứng. Giao diện điều khiển cục bộ không xác thực bên gọi. Người dùng hoặc tiến trình khác trên máy Mac có thể điều khiển kết nối. Chỉ sử dụng trên máy Mac cá nhân mà bạn tin cậy.
 
-**Để dùng hồ sơ AXIS độc lập hoặc mạng lưới trong Pro v63, hãy cài riêng [công cụ dòng lệnh Xtrim v65 cho Mac](https://github.com/Zichao-xu/Xtrim/releases/download/v65/xtrim-darwin-arm64.zip).** Trước khi cập nhật, hãy ngắt kết nối cũ và thoát Pro. Đối chiếu [mã kiểm tra](https://github.com/Zichao-xu/Xtrim/releases/download/v65/SHA256SUMS), giải nén rồi chạy `sudo ./xtrim install` trong thư mục vừa giải nén. Nếu chỉ dùng mihomo, bạn có thể bỏ qua bước này.
+**Để dùng hồ sơ AXIS độc lập hoặc mạng lưới trong Pro v64, hãy cài riêng [công cụ dòng lệnh Xtrim v65 cho Mac](https://github.com/Zichao-xu/Xtrim/releases/download/v65/xtrim-darwin-arm64.zip).** Trước khi cập nhật, hãy ngắt kết nối cũ và thoát Pro. Đối chiếu [mã kiểm tra](https://github.com/Zichao-xu/Xtrim/releases/download/v65/SHA256SUMS), giải nén rồi chạy `sudo ./xtrim install` trong thư mục vừa giải nén. Nếu chỉ dùng mihomo, bạn có thể bỏ qua bước này.
 
 1. Mở tệp DMG và kéo **Xtrim.app** vào thư mục Ứng dụng. Khi mở lần đầu, hãy cho phép cài đặt dịch vụ nền.
 2. Chọn cách kết nối bên dưới. Bạn cần có sẵn cấu hình proxy hoặc mạng AXIS.
@@ -41,7 +41,7 @@ Máy Mac dùng chip Apple · macOS 14 trở lên
 Chỉ có thể bật AXIS hoặc mihomo tại một thời điểm. Cổng ra của mạng AXIS xử lý IPv4 và DNS hệ thống. IPv6 vẫn dùng kết nối mạng cục bộ.
 
 <details open>
-<summary>Chuyển từ mạng lưới tích hợp trong v60 sang Pro v63</summary>
+<summary>Chuyển từ mạng lưới tích hợp trong v60 sang Pro v64</summary>
 
 Nếu đã tham gia mạng bằng Xtrim cài riêng, bạn vẫn giữ được tư cách thành viên. Nếu trước đây chỉ dùng mạng lưới tích hợp trong Pro v60, hãy xin lời mời mới và tham gia lại bằng Xtrim. Quản trị viên cần tạo lại mạng cũ trong Xtrim và mời lại các thiết bị.
 

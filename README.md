@@ -26,7 +26,7 @@ Apple silicon · macOS 14 or later
 
 > **Before installing** — This build has no Apple Developer ID signature or notarization. The local control interface does not authenticate callers. Other users or processes on your Mac could control the connection. Use it only on a trusted personal Mac.
 
-**AXIS in Pro v63** requires a separate [Xtrim v65 command-line tool for Mac](https://github.com/Zichao-xu/Xtrim/releases/download/v65/xtrim-darwin-arm64.zip) for both profiles and Mesh. If you’re upgrading, stop the old connection and quit Pro first. Check the [download checksum](https://github.com/Zichao-xu/Xtrim/releases/download/v65/SHA256SUMS), unzip the file and run `sudo ./xtrim install` in the extracted folder. Skip this step if you only use mihomo.
+**AXIS in Pro v64** requires a separate [Xtrim v65 command-line tool for Mac](https://github.com/Zichao-xu/Xtrim/releases/download/v65/xtrim-darwin-arm64.zip) for both profiles and Mesh. If you’re upgrading, stop the old connection and quit Pro first. Check the [download checksum](https://github.com/Zichao-xu/Xtrim/releases/download/v65/SHA256SUMS), unzip the file and run `sudo ./xtrim install` in the extracted folder. Skip this step if you only use mihomo.
 
 1. Open the DMG and drag **Xtrim.app** to Applications. On first launch, authorize the background service.
 2. Choose a setup below. You’ll need your own proxy configuration or AXIS network.
@@ -41,7 +41,7 @@ Apple silicon · macOS 14 or later
 Only one of AXIS and mihomo can be active at a time. An AXIS mesh exit routes IPv4 and system DNS. IPv6 stays on your local connection.
 
 <details open>
-<summary>Moving from v60 Mesh to Pro v63</summary>
+<summary>Moving from v60 Mesh to Pro v64</summary>
 
 Keep any membership already set up in standalone Xtrim. If you used only the Mesh built into Pro v60, ask for a new invitation and join again in Xtrim. Administrators should recreate the network and invite their devices.
 
